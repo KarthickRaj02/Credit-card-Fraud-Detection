@@ -1,0 +1,8 @@
+Prediction Result: Fraud Detected
+Recommendation: Recommendation: Investigate the transaction further.
+
+----------------------------
+Prediction Result: Fraud Detected
+Recommendation: Recommendation: Investigate the transaction further.
+
+----------------------------
